@@ -29,6 +29,8 @@
     "dotenv": "^16.0.1",
     "ethereum-indexer": "workspace:*",
     "ethereum-indexer-db-processors": "workspace:*",
+    "ethereum-indexer-utils": "workspace:*",
+    "ethereum-indexer-fs-cache": "workspace:*",
     "koa": "^2.13.4",
     "koa-bodyparser": "^4.3.0",
     "koa-json": "^2.0.2",

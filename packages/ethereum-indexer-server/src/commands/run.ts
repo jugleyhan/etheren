@@ -42,6 +42,10 @@ export default class Run extends Command {
       description: `ALLOW ANYONE TO CALL ADMIN FUNCTIONS`,
       default: false,
     }),
+    useFSCache: Flags.boolean({
+      description: `use fs cache to store event stream`,
+      default: false,
+    }),
   };
 
   public async run(): Promise<void> {
