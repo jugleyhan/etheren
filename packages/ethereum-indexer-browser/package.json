@@ -19,6 +19,7 @@
 	"dependencies": {
 		"ethereum-indexer": "workspace:*",
 		"named-logs": "^0.2.2",
-		"sveltore": "^0.0.1"
+		"sveltore": "^0.0.1",
+		"use-stores": "workspace:*"
 	}
 }
